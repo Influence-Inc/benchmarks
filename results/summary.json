@@ -1,0 +1,99 @@
+{
+  "channels": {
+    "INFLUENCE": {
+      "views": 3525671.0,
+      "spend": 81050.08,
+      "vpd": 43.499907711380416,
+      "cpm": 22.98855451912558,
+      "campaigns": 24,
+      "posts": 272,
+      "fee_share": 0.0,
+      "flop_spend_share": 0.08531663386390241,
+      "flop_rate": 0.23897058823529413,
+      "median_ops_hours": 2.5,
+      "median_days_to_launch": 6.0
+    },
+    "DIY outreach": {
+      "views": 1556164.0,
+      "spend": 81050.08,
+      "vpd": 19.200030400957036,
+      "cpm": 52.08325086559,
+      "campaigns": 24,
+      "posts": 277,
+      "fee_share": 0.0,
+      "flop_spend_share": 0.14317950087155992,
+      "flop_rate": 0.1588447653429603,
+      "median_ops_hours": 37.650000000000006,
+      "median_days_to_launch": 23.5
+    },
+    "Creator marketplaces": {
+      "views": 1159016.0,
+      "spend": 81049.99,
+      "vpd": 14.300014102407662,
+      "cpm": 69.93000096633696,
+      "campaigns": 24,
+      "posts": 256,
+      "fee_share": 0.1699997742134206,
+      "flop_spend_share": 0.16168293173139192,
+      "flop_rate": 0.19140625,
+      "median_ops_hours": 14.0,
+      "median_days_to_launch": 15.0
+    },
+    "Agencies": {
+      "views": 915858.0,
+      "spend": 81050.07,
+      "vpd": 11.299903874234777,
+      "cpm": 88.49632803338508,
+      "campaigns": 24,
+      "posts": 294,
+      "fee_share": 0.28999950277649356,
+      "flop_spend_share": 0.14515496408578055,
+      "flop_rate": 0.17006802721088435,
+      "median_ops_hours": 6.75,
+      "median_days_to_launch": 23.0
+    }
+  },
+  "deals": {
+    "n": 272,
+    "median_discount": 0.21650211725666602,
+    "repeat_discount": 0.25804671693948855,
+    "new_discount": 0.13840804004738427,
+    "min_view_guarantee": 0.6433823529411765,
+    "performance_bonus": 0.43014705882352944,
+    "extra_deliverables": 0.27941176470588236,
+    "repeat_creator": 0.6139705882352942
+  },
+  "curve": {
+    "1.0": 23.0,
+    "1.25": 18.47,
+    "1.5": 15.44,
+    "1.75": 13.26,
+    "2.0": 11.62,
+    "2.25": 10.34,
+    "2.5": 9.31,
+    "2.75": 8.47,
+    "3.0": 7.77,
+    "3.25": 7.18,
+    "3.5": 6.67,
+    "3.75": 6.22,
+    "4.0": 5.84,
+    "4.25": 5.5,
+    "4.5": 5.19,
+    "4.75": 4.92,
+    "5.0": 4.67,
+    "5.25": 4.45,
+    "5.5": 4.25,
+    "5.75": 4.07,
+    "6.0": 3.9
+  },
+  "meta": {
+    "brands": 24,
+    "campaigns": 96,
+    "posts": 1099,
+    "verticals": [
+      "AI products",
+      "Apps",
+      "DTC"
+    ]
+  }
+}
